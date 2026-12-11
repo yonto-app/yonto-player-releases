@@ -24,7 +24,9 @@ Each [release](https://github.com/yonto-app/yonto-player-releases/releases) carr
 - `Yonto-Phone-vX.Y.Z.apk` for Android phones and tablets.
 - `Yonto-Windows-x64-vX.Y.Z.msi` for Windows 10 and 11 on a 64-bit PC (preview). Installs for your Windows account alone, with no administrator, and updates itself.
 - `Yonto-Mac-arm64-vX.Y.Z.dmg` for a Mac with Apple silicon (M1 or later) and macOS 13 or later (preview). Drag it to Applications.
-- `Yonto-Linux-x86_64-vX.Y.Z.AppImage` for 64-bit x86 Linux (preview). Updates itself from each release.
+- `Yonto-Linux-x64-vX.Y.Z.AppImage` for 64-bit x86 Linux (preview). Updates itself from each release.
+
+To link to Yonto Player, use these addresses, each of which always downloads the newest release: [Android TV](https://player.yonto.app/download/latest/Yonto-AndroidTV.apk), [Android phone and tablet](https://player.yonto.app/download/latest/Yonto-Phone.apk), [Windows](https://player.yonto.app/download/latest/Yonto-Windows-x64.msi), [Mac](https://player.yonto.app/download/latest/Yonto-Mac-arm64.dmg) and [Linux](https://player.yonto.app/download/latest/Yonto-Linux-x64.AppImage).
 
 On a TV, the quickest way is the Downloader app: enter code **`9188303`** or type `player.yonto.app/tv` to fetch the latest TV APK ([Install on Android TV](https://player.yonto.app/docs/install-on-android-tv/)).
 On Windows, [Yonto Player in the Microsoft Store](https://apps.microsoft.com/detail/9NXTKB7ZMTSM?mode=direct) installs with nothing to confirm and updates automatically; the MSI is unsigned, so SmartScreen may say "Windows protected your PC" — choose **More info**, then **Run anyway** ([Install on Windows](https://player.yonto.app/docs/install-on-windows/)).
